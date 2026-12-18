@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Калькулятор</title>
+<meta name="claude:search" content="Калькулятор на русском языке с четырьмя действиями, процентами и сменой знака. Числа вводятся кнопками или с клавиатуры, над результатом видно выражение.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="screen">
+    <div id="expr"></div>
+    <div id="out" aria-live="polite">0</div>
+  </div>
+  <div class="keys">
+    <button class="fn" data-k="C">C</button>
+    <button class="fn" data-k="back" aria-label="Стереть">⌫</button>
+    <button class="fn" data-k="%">%</button>
+    <button class="op" data-k="/">÷</button>
+    <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+    <button class="op" data-k="*">×</button>
+    <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+    <button class="op" data-k="-">−</button>
+    <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+    <button class="op" data-k="+">+</button>
+    <button data-k="neg" aria-label="Сменить знак">±</button>
+    <button data-k="0">0</button>
+    <button data-k=".">,</button>
+    <button class="eq" data-k="=">=</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
